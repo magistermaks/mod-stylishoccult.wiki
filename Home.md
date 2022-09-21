@@ -1,1 +1,1 @@
-Welcome to the mod-stylishoccult wiki!
+Welcome to the Stylish Occult wiki!
